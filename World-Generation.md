@@ -1,0 +1,1 @@
+In Weird Force there is currently only 1 block in the world generator, forcium ore.
