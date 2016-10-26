@@ -1,0 +1,1 @@
+Volcanized forcium spawns any where in the nether. When mined it drops forcium shards
