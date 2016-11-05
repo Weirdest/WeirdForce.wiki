@@ -3,4 +3,5 @@ The projector block will project a force field to every other projector block 8m
 ![](https://github.com/Weirdest/WeirdForce/blob/master/screenshots/wiki_pics/projector.png)
 
 **Crafting:**
+
 ![](https://github.com/Weirdest/WeirdForce/blob/master/screenshots/wiki_pics/projector%20craft.png)
